@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(45, 143, 143);
+    background-image: url(https://plus.unsplash.com/premium_photo-1672088488042-9cca17729298?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    
+}
+
+#nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    position: relative;
+    z-index: 9;
+}
+#nav h1{
+    color: white;
+    font-size: 40px;
+}
+#nav button i{
+    color: white;
+    font-size: 30px;
+}
+#full-nav {
+    transition: all ease 0.5s;
+    width: 40%;
+    height: 100%;
+    position: fixed;
+    backdrop-filter: blur(10px);
+    top: 0;
+    right:-40%;
+    font-size: 40px;
+    padding: 100px 60px;
+    background-color: rgba(255, 255, 255, 0.292)
+    
+}
+#full-nav h4{
+    color: white;
+    padding: 10px 15px;
+} 
+#nav button {
+    background: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+/* #nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    position: relative;
+    z-index: 9;
+}
+
+#nav h1 {
+    color: white;
+    font-size: 40px;
+}
+
+#nav button {
+    background: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+#nav button i {
+    color: white;
+    font-size: 30px;
+}
+
+#full-nav {
+    width: 40%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    right: -40%;
+    backdrop-filter: blur(10px);
+    background-color: rgba(161, 158, 158, 0.594);
+    font-size: 30px;
+    padding: 100px 60px;
+    transition: all ease 0.5s;
+    z-index: 8;
+}
+
+#full-nav.active {
+    right: 0;
+}
+
+#full-nav h4 {
+    color: white;
+    padding: 15px 0;
+    cursor: pointer;
+} */
